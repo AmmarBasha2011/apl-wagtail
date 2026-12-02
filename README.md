@@ -24,7 +24,7 @@ pip install wagtail
 
 ## الكلمات اللي بتضيفها
 
-**942 عنصراً عربياً** (الدوال: 912، الثوابت: 30).
+**917 عنصراً عربياً** (الدوال: 889، الثوابت: 28).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -153,29 +153,6 @@ pip install wagtail
 | `واجتيل_ادمين_عروض_بولك_اكتيون_ريجيستري_بولك_اكتيون_ريجيستري` | `wagtail.admin.views.bulk_action.registry.BulkActionRegistry` | دالة |
 | `واجتيل_ادمين_عروض_بولك_اكتيون_ريجيستري_بولك_اكتيون_ريجيستري_جلب_بولك_اكتيون_كلاس` | `wagtail.admin.views.bulk_action.registry.BulkActionRegistry.get_bulk_action_class` | دالة |
 | `واجتيل_ادمين_عروض_بولك_اكتيون_ريجيستري_بولك_اكتيون_ريجيستري_جلب_بولك_اكتيونس_فور_موديل` | `wagtail.admin.views.bulk_action.registry.BulkActionRegistry.get_bulk_actions_for_model` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين` | `wagtail.admin.views.mixins.SpreadsheetExportMixin` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_إلى_رو_قاموس` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.to_row_dict` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_اس_سبريدشيت` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.as_spreadsheet` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_اكتب_كسف_رو` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.write_csv_row` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_اكتب_كسف_ريسبونس` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.write_csv_response` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_اكتب_كسلسكس` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.write_xlsx` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_اكتب_كسلسكس_ريسبونس` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.write_xlsx_response` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_بريبروسيس_فيلد_قيمة` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.preprocess_field_value` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_تدفق_كسف` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.stream_csv` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_جلب_باجينات_حسب` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.get_paginate_by` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_جلب_بريبروسيس_فونكتيون` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.get_preprocess_function` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_جلب_فيلينام` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.get_filename` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_جلب_هيدينج` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.get_heading` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_جلب_يكسبورت_ورل` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.get_export_url` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_جينيرات_كسلسكس_رو` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.generate_xlsx_row` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_سيتوب` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.setup` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_شو_يكسبورت_بوتونس` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.show_export_buttons` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_هيدير_مور_بوتونس` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.header_more_buttons` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_قائمة_إلى_نص` | `wagtail.admin.views.mixins.list_to_str` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_يتشو` | `wagtail.admin.views.mixins.Echo` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_يتشو_اكتب` | `wagtail.admin.views.mixins.Echo.write` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_يكسيل_تاريخ_فورماتير` | `wagtail.admin.views.mixins.ExcelDateFormatter` | دالة |
-| `واجتيل_ادمين_عروض_ميكسينس_يكسيل_تاريخ_فورماتير_جلب` | `wagtail.admin.views.mixins.ExcelDateFormatter.get` | دالة |
 | `واجتيل_ادمين_عروض_ي_18_ن_لوكاليزيد_جس_كاتالوج` | `wagtail.admin.views.i18n.localized_js_catalog` | دالة |
 | `واجتيل_ادمين_لوكاليزاتيون_جلب_افيلابل_ادمين_لانجواجيس` | `wagtail.admin.localization.get_available_admin_languages` | دالة |
 | `واجتيل_ادمين_لوكاليزاتيون_جلب_جس_ترجمة_سترينجس` | `wagtail.admin.localization.get_js_translation_strings` | دالة |
@@ -946,8 +923,6 @@ pip install wagtail
 | `واجتيل_ابي_ريتش_نص_API_ريتش_نص_فورمات_DB_ماركدون` | `wagtail.api.rich_text.APIRichText.FORMAT_DB_MARKDOWN` | ثابت |
 | `واجتيل_ابي_ريتش_نص_API_ريتش_نص_فورمات_HTML` | `wagtail.api.rich_text.APIRichText.FORMAT_HTML` | ثابت |
 | `واجتيل_ابي_ريتش_نص_API_ريتش_نص_فورمات_ماركدون` | `wagtail.api.rich_text.APIRichText.FORMAT_MARKDOWN` | ثابت |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_فورمات_CSV` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.FORMAT_CSV` | ثابت |
-| `واجتيل_ادمين_عروض_ميكسينس_سبريدشيت_يكسبورت_ميكسين_فورمات_XLSX` | `wagtail.admin.views.mixins.SpreadsheetExportMixin.FORMAT_XLSX` | ثابت |
 | `واجتيل_ادمين_ميساجيس_NON_FIELD_يرورس` | `wagtail.admin.messages.NON_FIELD_ERRORS` | ثابت |
 | `واجتيل_سيرتش_باكيندس_داتاباس_بوستجريس_ويغتس_ويغتس` | `wagtail.search.backends.database.postgres.weights.WEIGHTS` | ثابت |
 | `واجتيل_سيرتش_باكيندس_داتاباس_بوستجريس_ويغتس_ويغتس_COUNT` | `wagtail.search.backends.database.postgres.weights.WEIGHTS_COUNT` | ثابت |
