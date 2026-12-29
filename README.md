@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة wagtail للغة APL
 
 نظام محتوى واجتيل. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wagtail`.
